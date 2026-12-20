@@ -910,3 +910,612 @@
     - SaaS
   linkedin: https://www.linkedin.com/company/emergent-3/jobs/
   last_verified: 2026-12-20
+
+- name: ACT360 Web & IT
+  url: https://act360-web-it-inc.breezy.hr/
+  status: hiring
+  location: Canada
+  positions:
+    - title: Web Developer
+      url: https://act360-web-it-inc.breezy.hr/p/b3db087a3a21-web-developer
+      tags:
+        - Laravel
+        - WordPress
+        - Drupal
+        - TypeScript
+        - MySQL
+        - AI
+  industries:
+    - Web
+    - IT Services
+  linkedin: https://www.linkedin.com/company/act360webit/jobs/
+  last_verified: 2026-12-20
+
+- name: Coalition Technologies
+  url: https://app.testedrecruits.com/jobsListings/1/coalition-technologies
+  status: hiring
+  positions:
+    - title: Remote PHP / Laravel Developer
+      url: https://app.testedrecruits.com/posting/16869
+      tags:
+        - Laravel
+        - WordPress
+        - Magento
+        - MySQL
+        - JavaScript
+  industries:
+    - Web
+    - Digital
+  benefits:
+    - Profit-sharing bonus plan
+    - Paid time off
+    - Subsidized gym memberships
+    - Device upgrade and learning reimbursement
+    - International health insurance reimbursement
+  last_verified: 2026-12-20
+
+- name: Ethixbase360
+  url: https://ethixbase360.bamboohr.com/careers
+  status: hiring
+  location: UK, India
+  positions:
+    - title: Backend Test Automation Software Engineer (PHP)
+      url: https://ethixbase360.bamboohr.com/careers/119
+      tags:
+        - Laravel
+        - AWS
+        - AI
+    - title: IN - Backend Test Automation Software Engineer (PHP)
+      url: https://ethixbase360.bamboohr.com/careers/120
+      tags:
+        - Laravel
+        - AWS
+        - AI
+  industries:
+    - Compliance
+    - SaaS
+  linkedin: https://www.linkedin.com/company/ethixbase360/jobs/
+  last_verified: 2026-12-20
+
+- name: First Due
+  url: https://job-boards.greenhouse.io/localitymediallcdbafirstdue
+  status: hiring
+  location: USA
+  positions:
+    - title: Senior Application Security Engineer
+      url: https://job-boards.greenhouse.io/localitymediallcdbafirstdue/jobs/4556131009
+      tags:
+        - PHP
+        - Vue
+        - JavaScript
+        - PostgreSQL
+        - AWS
+  industries:
+    - SaaS
+    - Public Safety
+  linkedin: https://www.linkedin.com/company/firstdue/jobs/
+  last_verified: 2026-12-20
+
+- name: Killer Aces Media
+  url: https://careers.smartrecruiters.com/KillerAcesMedia
+  status: hiring
+  positions:
+    - title: Senior REST API Developer (Remote)
+      url: https://jobs.smartrecruiters.com/KillerAcesMedia/743999699352320-senior-rest-api-developer-remote-
+      tags:
+        - PHP
+        - Laravel
+        - JavaScript
+        - React
+        - Docker
+  industries:
+    - Media
+    - Personal Finance
+  benefits:
+    - Paid holidays and vacation
+  last_verified: 2026-12-20
+
+- name: MAI Group
+  url: https://mai-group.jobs.personio.de/
+  status: hiring
+  location: Germany
+  positions:
+    - title: Shopware Developer (all genders)
+      url: https://mai-group.jobs.personio.de/job/2807093
+      tags:
+        - PHP
+        - MySQL
+        - JavaScript
+        - AI
+  industries:
+    - Digital
+    - E-commerce
+  benefits:
+    - Flexible working hours and workations
+    - Training and conference budget
+    - Company pension with employer contribution
+    - JobRad bike leasing
+  linkedin: https://www.linkedin.com/company/mai-group/jobs/
+  last_verified: 2026-12-20
+
+- name: Raizcorp
+  url: https://raizcorp.simplify.hr/
+  status: hiring
+  location: South Africa
+  positions:
+    - title: Full stack software developer
+      url: https://raizcorp.simplify.hr/vacancy/l1ppgm
+      tags:
+        - Laravel
+        - Vue
+        - TypeScript
+        - Inertia
+        - PostgreSQL
+        - Filament
+  industries:
+    - Business Development
+    - SaaS
+  linkedin: https://www.linkedin.com/company/raizcorp_2/jobs/
+  last_verified: 2026-12-20
+
+- name: Strive
+  url: https://strive.breezy.hr/
+  status: hiring
+  location: USA
+  positions:
+    - title: Software Engineer - Laravel
+      url: https://strive.breezy.hr/p/f879f717b552-software-engineer-laravel
+      tags:
+        - Laravel
+        - React
+        - MySQL
+        - AWS
+        - Docker
+  industries:
+    - Employee Benefits
+    - SaaS
+  linkedin: https://www.linkedin.com/company/striveemployeeapp/jobs/
+  last_verified: 2026-12-20
+
+- name: EyeCarePro
+  url: https://ecp.careers-page.com/
+  status: hiring
+  positions:
+    - title: Senior Full Stack Developer
+      url: https://ecp.careers-page.com/jobs/3add7785-65fa-42b1-a418-be52c5b2e335
+      tags:
+        - Laravel
+        - Angular
+        - MySQL
+        - PostgreSQL
+        - Docker
+        - Kubernetes
+  industries:
+    - Healthcare
+    - SaaS
+    - Digital Marketing
+  linkedin: https://www.linkedin.com/company/1241827/jobs/
+  last_verified: 2026-12-20
+
+- name: Jomablue
+  url: https://jomablue.com/careers/
+  status: hiring
+  location: Australia
+  positions:
+    - title: Senior Laravel Software Developer - Remote
+      url: https://jobs.employmenthero.com/application_jobs/74bc61bd-2b2a-47f4-8f00-730953e1ddb2/view
+      tags:
+        - Laravel
+        - React
+        - Vue
+        - Angular
+        - AWS
+        - Docker
+    - title: Senior Laravel Software Developer - Remote 12 Month Max Term Contract
+      url: https://jobs.employmenthero.com/application_jobs/fe3f5a03-b0ba-4e0b-ad8c-d7adc74d7673/view
+      tags:
+        - Laravel
+        - React
+        - Vue
+        - Angular
+        - AWS
+        - Docker
+  industries:
+    - Event Technology
+    - SaaS
+  linkedin: https://www.linkedin.com/company/jomablue/jobs/
+  last_verified: 2026-12-20
+
+- name: LearnTastic
+  url: https://learntastic.applytojob.com/apply
+  status: hiring
+  positions:
+    - title: Laravel Developer
+      url: https://learntastic.applytojob.com/apply/nNvJlsr4L5/Laravel-Developer
+      tags:
+        - Laravel
+        - MySQL
+        - JavaScript
+  industries:
+    - E-learning
+    - Continuing Education
+  last_verified: 2026-12-20
+
+- name: Platinumlist
+  url: https://apply.workable.com/platinum-list/
+  status: hiring
+  location: India, Georgia, Serbia
+  positions:
+    - title: Lead AI Engineer (Full-Stack)
+      url: https://apply.workable.com/platinum-list/j/34422D223A/
+      tags:
+        - PHP
+        - React
+        - Next.js
+        - TypeScript
+        - Python
+        - AI
+  industries:
+    - Ticketing
+    - Events
+  last_verified: 2026-12-20
+
+- name: Profitroom
+  url: https://profitroom.zohorecruit.eu/jobs/careers
+  status: hiring
+  location: Poland
+  positions:
+    - title: Product Engineer / Product Builder - Backend or Full-stack - Employment Contract (UoP)
+      url: https://profitroom.zohorecruit.eu/jobs/careers/7740000018067222/Product-Engineer-Product-Builder-Backend-or-Full-stack-Employment-Contract-UoP
+      tags:
+        - Laravel
+        - Symfony
+        - Vue
+        - TypeScript
+        - AI
+    - title: Product Engineering Cooperation - Backend or Full-stack | B2B
+      url: https://profitroom.zohorecruit.eu/jobs/careers/7740000018067240
+      tags:
+        - Laravel
+        - Symfony
+        - Vue
+        - TypeScript
+        - AI
+  industries:
+    - Hospitality
+    - SaaS
+  linkedin: https://www.linkedin.com/company/profitroom/jobs/
+  last_verified: 2026-12-20
+
+- name: Quero Passagem
+  url: https://queropassagem.inhire.app/vagas
+  status: hiring
+  location: Brazil
+  positions:
+    - title: Desenvolvedor Full Stack Mobile Pleno (Ionic & Laravel)
+      url: https://queropassagem.inhire.app/vagas/6afa4fba-82c1-49ca-9ff7-01f21b0a5f3d/desenvolvedor-full-stack-mobile-pleno-ionic-and-laravel
+      tags:
+        - Laravel
+        - Angular
+        - MySQL
+        - Docker
+    - title: Pessoa Desenvolvedora Sênior | PHP
+      url: https://queropassagem.inhire.app/vagas/0cb9d809-4549-44c3-9108-83a0d2e14e50/pessoa-desenvolvedora-senior-or-php
+      tags:
+        - Laravel
+        - MySQL
+        - Angular
+        - Vue
+  industries:
+    - Travel
+    - Marketplace
+  benefits:
+    - Health and dental plan fully paid by the company
+    - Home office allowance
+    - Day off on your birthday
+    - Gympass
+  linkedin: https://www.linkedin.com/company/queropassagem/jobs/
+  last_verified: 2026-12-20
+
+- name: Rayda
+  url: https://rayda.zohorecruit.com/jobs/Careers
+  status: hiring
+  positions:
+    - title: Senior Full-Stack Engineer
+      url: https://rayda.zohorecruit.com/jobs/Careers/759575000003936033/Senior-Full-Stack-Engineer
+      tags:
+        - Laravel
+        - Next.js
+        - React
+        - TypeScript
+        - Node.js
+        - AI
+  industries:
+    - IT Asset Management
+    - SaaS
+  linkedin: https://www.linkedin.com/company/raydahq/jobs/
+  last_verified: 2026-12-20
+
+- name: Revun
+  url: https://www.revun.com/careers/
+  status: hiring
+  location: India
+  positions:
+    - title: Full-Stack Developer
+      url: https://www.revun.com/careers/full-stack-developer-bengaluru/
+      tags:
+        - Laravel
+        - AI
+  industries:
+    - PropTech
+    - SaaS
+  linkedin: https://www.linkedin.com/company/revun/jobs/
+  last_verified: 2026-12-20
+
+- name: Zable
+  url: https://jobs.ashbyhq.com/Zable
+  status: hiring
+  location: EU, Mexico, Argentina
+  positions:
+    - title: Senior Product Engineer - PHP
+      url: https://jobs.ashbyhq.com/Zable/15a2e4ce-ccad-4bef-8acc-b3ee35b7265d
+      tags:
+        - Symfony
+        - PostgreSQL
+        - AWS
+        - Docker
+        - Kubernetes
+    - title: Senior Software Engineer
+      url: https://jobs.ashbyhq.com/Zable/1ba21ee9-5790-4328-a273-2c78926e2eb0
+      tags:
+        - Symfony
+        - PostgreSQL
+        - AWS
+        - Docker
+        - Kubernetes
+    - title: Staff Software Engineer
+      url: https://jobs.ashbyhq.com/Zable/d63dac19-90bc-4b0d-8350-820a2d235696
+      tags:
+        - Symfony
+        - PostgreSQL
+        - AWS
+        - Docker
+        - Kubernetes
+        - AI
+  industries:
+    - Fintech
+    - Consumer Finance
+  benefits:
+    - Private healthcare
+    - Stock options
+  last_verified: 2026-12-20
+
+- name: Propello Cloud
+  url: https://apply.workable.com/propello-cloud/
+  status: hiring
+  location: UK
+  positions:
+    - title: Head of Product & Technology
+      url: https://apply.workable.com/propello-cloud/j/90D0840938/
+      tags:
+        - Laravel
+        - AWS
+        - AI
+  industries:
+    - SaaS
+    - Loyalty & Rewards
+  benefits:
+    - Discretionary bonuses
+    - Pension scheme
+    - Generous holiday entitlement
+    - Health cash plan
+  linkedin: https://www.linkedin.com/company/propello-cloud/jobs/
+  last_verified: 2026-12-20
+
+- name: Cerina
+  url: https://www.cerinahealth.com/careers
+  status: hiring
+  location: India
+  positions:
+    - title: Full Stack Engineer
+      url: https://www.cerinahealth.com/careers/full-stack-engineer
+      tags:
+        - Laravel
+        - Python
+        - React
+        - TypeScript
+        - PostgreSQL
+        - AI
+  industries:
+    - Healthcare
+  linkedin: https://www.linkedin.com/company/cerinahealth/jobs/
+  last_verified: 2026-12-20
+
+- name: Daltez
+  url: https://daltez.vagas.solides.com.br/
+  status: hiring
+  location: Brazil
+  positions:
+    - title: Desenvolvedor Back-end
+      url: https://daltez.vagas.solides.com.br/vaga/961236
+      tags:
+        - Laravel
+        - AI
+  industries:
+    - Food Distribution
+    - Logistics
+  last_verified: 2026-12-20
+
+- name: e.Republic
+  url: https://ats.rippling.com/erepublic/jobs
+  status: hiring
+  location: USA
+  positions:
+    - title: Snr Developer
+      url: https://ats.rippling.com/erepublic/jobs/c3dfaa0a-f2ab-4655-8cde-4ae6d99baac9
+      tags:
+        - Laravel
+        - Vue
+        - MySQL
+        - AWS
+  industries:
+    - Media
+    - Government
+  benefits:
+    - Fully remote, work from anywhere in the U.S.
+    - 401(k) and HSA matching
+    - Flexible vacation policy
+    - Home-office technology stipend
+    - Paid sick leave from day 1
+  linkedin: https://www.linkedin.com/company/e-republic-inc-/jobs/
+  last_verified: 2026-12-20
+
+- name: Felix
+  url: https://www.felixforyou.ca/careers/
+  status: hiring
+  location: Canada
+  positions:
+    - title: Sr. Software Engineer
+      url: https://jobs.ashbyhq.com/Felix/c748d3de-a8f0-45dd-b46f-61e314d634e8
+      tags:
+        - Laravel
+        - Vue
+        - JavaScript
+  industries:
+    - Healthcare
+  benefits:
+    - Full medical, dental and vision benefits
+    - 4 weeks vacation
+    - Stock option grant
+    - Maternity/paternity policy
+    - Remote first, work from anywhere in Canada
+  linkedin: https://www.linkedin.com/company/felixhealthca/jobs/
+  last_verified: 2026-12-20
+
+- name: Infinity
+  url: https://startinfinity.com/career
+  status: hiring
+  positions:
+    - title: Tech Lead - Senior Full Stack Developer
+      url: https://startinfinity.com/career/tech-lead
+      tags:
+        - Laravel
+        - Vue
+        - JavaScript
+    - title: Full Stack Developer (Senior)
+      url: https://startinfinity.com/career/full-stack-developer-senior
+      tags:
+        - PHP
+        - JavaScript
+        - Vue
+  industries:
+    - SaaS
+    - Productivity
+  linkedin: https://www.linkedin.com/company/startinfinity/jobs/
+  last_verified: 2026-12-20
+
+- name: Juskys Gruppe
+  url: https://juskys-gruppe-gmbh.jobs.personio.de/
+  status: hiring
+  location: Germany
+  positions:
+    - title: AI Software Engineer (m/w/d) – Automation & AI (Laravel/PHP)
+      url: https://juskys-gruppe-gmbh.jobs.personio.de/job/2722068
+      tags:
+        - Laravel
+        - AI
+        - MySQL
+        - Docker
+  industries:
+    - E-commerce
+  benefits:
+    - Up to 100% remote work
+    - Flexible working hours
+  last_verified: 2026-12-20
+
+- name: Laravel
+  url: https://apply.workable.com/laravel/
+  status: hiring
+  location: APAC
+  positions:
+    - title: Technical Support Engineer (APAC)
+      url: https://apply.workable.com/laravel/j/AF8A58873E/
+      tags:
+        - Laravel
+        - MySQL
+        - Redis
+        - AWS
+  industries:
+    - Developer tools
+  benefits:
+    - Fully remote and globally distributed team
+    - Option to attend Laracon conferences
+    - Company equity
+    - Family leave
+  last_verified: 2026-12-20
+
+- name: MedTrainer
+  url: https://medtrainer.com/careers/
+  status: hiring
+  location: Mexico
+  positions:
+    - title: Senior Backend Software Engineer (PHP)
+      url: https://medtrainer.com/company/careers/?gh_jid=4540903009
+      tags:
+        - Laravel
+        - Symfony
+        - AI
+  industries:
+    - Healthcare
+    - SaaS
+  benefits:
+    - Major medical insurance
+    - Home office support (internet, electricity, chair)
+    - Company-provided English classes
+    - Savings plan
+    - Paid time off including personal days
+  linkedin: https://www.linkedin.com/company/medtrainer/jobs/
+  last_verified: 2026-12-20
+
+- name: MOJAM
+  url: https://mojam.co/careers/
+  status: hiring
+  positions:
+    - title: Senior PHP Engineer
+      url: https://mojam.co/careers/senior-php-developer-3/
+      tags:
+        - Laravel
+        - MySQL
+        - Redis
+        - AI
+  industries:
+    - Gaming
+  benefits:
+    - Home office budget and up to $250/month for a coworking space
+    - Workations twice a year
+    - Performance bonus
+    - $150/month wellness bonus
+    - Up to $600 a year for training
+    - 18 days of paid vacation
+  linkedin: https://www.linkedin.com/company/mojam/jobs/
+  last_verified: 2026-12-20
+
+- name: Nevvon
+  url: https://www.nevvon.com/careers/
+  status: hiring
+  location: Canada
+  positions:
+    - title: Senior Laravel Developer (Backend Lead with Full-Stack Exposure)
+      url: https://www.nevvon.com/careers/senior-laravel-developerbackend-lead-with-full-stack-exposure/
+      tags:
+        - Laravel
+        - MySQL
+        - Docker
+        - AWS
+  industries:
+    - Healthcare
+    - Education
+  benefits:
+    - Extended health care
+  linkedin: https://www.linkedin.com/company/nevvon/jobs/
+  last_verified: 2026-12-20
