@@ -380,15 +380,6 @@
   glassdoor: https://www.glassdoor.com/Overview/Working-at-Modus-Create-EI_IE718505.11,23.htm
   last_verified: 2026-12-20
 
-- name: Nagarro
-  url: https://www.nagarro.com/en/careers
-  status: no-active-openings
-  industries:
-    - Technology
-  linkedin: https://www.linkedin.com/company/nagarro/jobs/
-  glassdoor: https://www.glassdoor.com/Overview/Working-at-Nagarro-EI_IE240077.11,18.htm
-  last_verified: 2026-12-20
-
 - name: Nordhealth
   url: https://careers.nordhealth.com/jobs
   status: no-active-openings
